@@ -92,7 +92,7 @@ The browser demo is a port. The original is a Node benchmark with
             run: 200,000 rows, 9 workers, median of three, on a MacBook.
 </p> <dl class="ed-ledger"> <div class="ed-metric"><dt>555 ms</dt><dd>Inline, main thread — 69.1% on time</dd></div><div class="ed-metric"><dt>159 ms</dt><dd>Pool, rows copied — 43.8% on time</dd></div><div class="ed-metric"><dt>133 ms</dt><dd>Pool, range sent — 71.4% on time</dd></div> </dl> <p class="ed-body">
 Both run the same <code>task.js</code>. Building this page on Node
- v24.7.0 over 20,000 rows produced
+ v22.20.0 over 20,000 rows produced
  <strong>20000:10142346</strong>, and your browser prints its own
             fingerprint on every run above. They have to match — and if they ever don't,
             the demo refuses to report a speedup rather than showing you a number it
