@@ -32,7 +32,9 @@
 On an energy-market platform, a daily export pinned the thread that was
         supposed to be serving everyone else. Moving it into a worker pool freed that
         thread. This page does the same thing to this tab, so you can
-        watch it happen and read the numbers yourself.
+        watch it happen and read the numbers yourself. There's also
+<a href="https://youtube.com/shorts/xycs-AkT2Hs" target="_blank" rel="noopener">a 33-second video on YouTube&nbsp;↗</a>
+about a worker pool that made things faster and less responsive.
 </p> <div class="ed-hero-meta"> <span class="ed-status is-enterprise">Live demo</span> <span class="mono-pill">Web Workers</span> <a class="mono-pill" href="https://github.com/calindotgabriel/node-worker-pool-bench" target="_blank" rel="noopener">node-worker-pool-bench ↗</a> </div> </section> <section class="ed-section"> <div class="ed-section-grid"> <span class="ed-section-no"></span> <div> <h2 class="ed-h2">One thread</h2> <p class="ed-body">
 Node runs your JavaScript on one thread. While that thread is hashing
             200,000 rows, it is doing only that. It cannot answer a request, or a health
